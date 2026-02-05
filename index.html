@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Farhan Fauzan | Portofolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- 1. Header & Navigasi -->
+    <header class="fixed w-full z-50 glass-effect">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold gradient-text">Farhan.</div>
+            
+            <!-- Desktop Menu -->
+            <ul class="hidden md:flex space-x-8 font-medium">
+                <li><a href="#home" class="hover:text-blue-600 transition">Home</a></li>
+                <li><a href="#about" class="hover:text-blue-600 transition">About</a></li>
+                <li><a href="#portfolio" class="hover:text-blue-600 transition">Portfolio</a></li>
+                <li><a href="#contact" class="hover:text-blue-600 transition">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-2xl" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- 2. Beranda (Home) -->
+    <section id="home" class="pt-32 pb-20 px-6">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-1/2 text-center md:text-left">
+                <h2 class="text-xl font-medium text-blue-600 mb-2">Halo, Selamat Datang!</h2>
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-4">Saya <span class="gradient-text">Muhammad Farhan Fauzan</span></h1>
+                <p class="text-lg text-slate-600 mb-8">Seorang Pelajar yang berdedikasi dan antusias dalam dunia digital dan teknologi.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#portfolio" class="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-200 text-center">Lihat Portofolio</a>
+                    <a href="#contact" class="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition text-center">Hubungi Saya</a>
+                </div>
+            </div>
+            <div class="md:w-1/3 mt-12 md:mt-0 flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80">
+                    <div class="absolute inset-0 bg-blue-600 rounded-3xl rotate-6 opacity-20"></div>
+                    <div class="absolute inset-0 bg-slate-200 rounded-3xl overflow-hidden shadow-2xl">
+                        <!-- Placeholder for Photo -->
+                        <img src="https://raw.githubusercontent.com/farhanfauzan2388-hub/portofolio/refs/heads/main/b5731a0c-0ebc-4805-84d1-e4c631ed02af.jpg" alt="Foto Muhammad Farhan Fauzan" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-500">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Tentang Saya (About Me) -->
+    <section id="about" class="py-20 bg-white px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Tentang Saya</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4">Profil Singkat</h3>
+                    <p class="text-slate-600 leading-relaxed mb-6">
+                        Halo! Saya seorang siswa di <strong>SMAN 1 Subang</strong> yang sangat antusias dengan perkembangan teknologi dan desain kreatif. Saya aktif dalam Ekstrakurikuler yang mengasah kemampuan kepemimpinan dan kerja sama tim saya.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed mb-6">
+                        Salah satu pencapaian yang paling berkesan bagi saya adalah keberhasilan dalam menyeimbangkan antara aktivitas organisasi dan prestasi akademik yang memuaskan.
+                    </p>
+                    <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-600">
+                        <p class="italic text-blue-800">"Saya berminat untuk melanjutkan studi saya di <strong>Universitas Pendidikan Indonesia</strong>."</p>
+                    </div>
+                </div>
+                
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-semibold mb-4">Riwayat Pendidikan</h3>
+                    <div class="relative border-l-2 border-slate-200 pl-6 space-y-8">
+                        <div class="relative">
+                            <div class="absolute -left-[31px] w-4 h-4 bg-blue-600 rounded-full border-4 border-white shadow"></div>
+                            <h4 class="font-bold">SMA NEGERI 1 SUBANG</h4>
+                            <p class="text-sm text-slate-500">Sekarang</p>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute -left-[31px] w-4 h-4 bg-slate-300 rounded-full border-4 border-white shadow"></div>
+                            <h4 class="font-bold">MTsN 1 Subang</h4>
+                            <p class="text-sm text-slate-500">Menengah Pertama</p>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute -left-[31px] w-4 h-4 bg-slate-300 rounded-full border-4 border-white shadow"></div>
+                            <h4 class="font-bold">SD Samratulangi</h4>
+                            <p class="text-sm text-slate-500">Sekolah Dasar</p>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute -left-[31px] w-4 h-4 bg-slate-300 rounded-full border-4 border-white shadow"></div>
+                            <h4 class="font-bold">TK Pembina</h4>
+                            <p class="text-sm text-slate-500">Taman Kanak-kanak</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <h4 class="font-semibold mb-3 italic">Keunggulan Akademik:</h4>
+                        <div class="flex gap-4">
+                            <span class="bg-green-100 text-green-700 px-4 py-1 rounded-full text-sm font-bold">MATEMATIKA: 95</span>
+                            <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-bold">PJOK: 90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Keahlian (Skills) -->
+    <section class="py-20 px-6 bg-slate-50">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-16">Keahlian</h2>
+            <div class="grid md:grid-cols-2 gap-16">
+                <!-- Hard Skills -->
+                <div>
+                    <h3 class="text-xl font-bold mb-8 flex items-center"><i class="fas fa-tools mr-3 text-blue-600"></i> Hard Skills</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">English</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
+                                <div class="bg-blue-600 h-full w-[85%]"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Video Editing</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
+                                <div class="bg-blue-600 h-full w-[75%]"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Desain Grafis Dasar</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
+                                <div class="bg-blue-600 h-full w-[80%]"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Soft Skills -->
+                <div>
+                    <h3 class="text-xl font-bold mb-8 flex items-center"><i class="fas fa-user-check mr-3 text-blue-600"></i> Soft Skills</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex items-center card-hover">
+                            <i class="fas fa-comments text-blue-500 mr-4"></i> Komunikasi Efektif
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex items-center card-hover">
+                            <i class="fas fa-users text-blue-500 mr-4"></i> Leadership
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex items-center card-hover">
+                            <i class="fas fa-lightbulb text-blue-500 mr-4"></i> Problem Solving
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex items-center card-hover">
+                            <i class="fas fa-clock text-blue-500 mr-4"></i> Manajemen Waktu
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5 & 6. Portfolio & Pengalaman -->
+    <section id="portfolio" class="py-20 bg-white px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Karya & Prestasi</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition group">
+                    <div class="h-48 bg-slate-200 relative">
+                        <img src="https://via.placeholder.com/400x250" alt="Proyek 1" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2">Desain Media Kreatif</h4>
+                        <p class="text-slate-600 text-sm mb-4">Pengembangan aset visual untuk kebutuhan konten media sosial sekolah.</p>
+                        <a href="#" class="text-blue-600 font-semibold flex items-center hover:underline">Lihat Detail <i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+                    </div>
+                </div>
+
+                <!-- Experience Card -->
+                <div class="bg-blue-600 text-white rounded-2xl p-6 flex flex-col justify-center">
+                    <div class="mb-4 text-3xl opacity-80"><i class="fas fa-mountain"></i></div>
+                    <h4 class="text-2xl font-bold mb-2">Wana Putera</h4>
+                    <p class="opacity-90 mb-4 text-sm leading-relaxed">Aktif dalam organisasi Pencinta Alam, mengasah ketahanan fisik, mental, dan rasa cinta terhadap lingkungan.</p>
+                    <span class="inline-block bg-white/20 px-3 py-1 rounded-lg text-xs font-medium self-start uppercase tracking-wider">Organisasi</span>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition group">
+                    <div class="h-48 bg-slate-200 relative">
+                        <img src="https://via.placeholder.com/400x250" alt="Proyek 2" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2">Project Video Profil</h4>
+                        <p class="text-slate-600 text-sm mb-4">Editing video sinematik untuk dokumentasi kegiatan ekstrakurikuler.</p>
+                        <a href="#" class="text-blue-600 font-semibold flex items-center hover:underline">Lihat Detail <i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sertifikat/Prestasi Ringkas -->
+            <div class="mt-16 bg-slate-900 text-white p-8 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-6">
+                    <div class="w-16 h-16 bg-blue-600/20 rounded-full flex items-center justify-center text-blue-400 text-2xl">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div>
+                        <h5 class="text-xl font-bold tracking-wide">Prestasi & Sertifikat</h5>
+                        <p class="text-slate-400">Terus belajar dan berkompetisi di tingkat regional.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="bg-slate-800 px-6 py-4 rounded-2xl border border-slate-700 text-center">
+                        <div class="text-2xl font-bold">10+</div>
+                        <div class="text-xs uppercase text-slate-500">Proyek Selesai</div>
+                    </div>
+                    <div class="bg-slate-800 px-6 py-4 rounded-2xl border border-slate-700 text-center">
+                        <div class="text-2xl font-bold">5+</div>
+                        <div class="text-xs uppercase text-slate-500">Sertifikat</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Kontak (Contact) -->
+    <section id="contact" class="py-20 px-6 bg-slate-50">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-3xl font-bold text-center mb-16">Hubungi Saya</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Mari Berdiskusi</h3>
+                    <p class="text-slate-600 mb-8">Saya selalu terbuka untuk kolaborasi baru atau sekadar bertukar pikiran. Jangan ragu untuk menghubungi saya melalui saluran di bawah ini.</p>
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <span>farhanfauzan2388@gmail.com</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <span>083176915547</span>
+                        </li>
+                    </ul>
+
+                    <div class="flex gap-4 mt-8">
+                        <a href="https://instagram.com/_a4han_a7zan" target="_blank" class="w-12 h-12 bg-white shadow-sm border border-slate-200 rounded-full flex items-center justify-center hover:bg-pink-500 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-white shadow-sm border border-slate-200 rounded-full flex items-center justify-center hover:bg-blue-700 hover:text-white transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-white shadow-sm border border-slate-200 rounded-full flex items-center justify-center hover:bg-slate-900 hover:text-white transition">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Form Kontak Sederhana -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                    <form onsubmit="event.preventDefault(); alert('Pesan Anda telah terkirim (Simulasi)!');">
+                        <div class="mb-4">
+                            <label class="block text-sm font-semibold mb-2">Nama Anda</label>
+                            <input type="text" placeholder="Masukkan nama" class="w-full px-4 py-2 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-blue-500" required>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-sm font-semibold mb-2">Email</label>
+                            <input type="email" placeholder="email@contoh.com" class="w-full px-4 py-2 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-blue-500" required>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-semibold mb-2">Pesan</label>
+                            <textarea rows="4" placeholder="Tulis pesan Anda..." class="w-full px-4 py-2 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-blue-500" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-bold hover:bg-blue-700 transition">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="py-10 bg-white border-t border-slate-100">
+        <div class="container mx-auto px-6 text-center">
+            <div class="text-2xl font-bold gradient-text mb-4">Farhan.</div>
+            <p class="text-slate-500 text-sm mb-6 max-w-md mx-auto">Membangun masa depan melalui teknologi dan kreativitas, selangkah demi selangkah.</p>
+            <div class="border-t border-slate-100 pt-8 mt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-400 text-xs italic">&copy; Farhan – 2026. Dibuat dengan antusias.</p>
+                <div class="flex space-x-6 text-slate-400 text-sm">
+                    <a href="#home" class="hover:text-blue-600 transition">Beranda</a>
+                    <a href="#about" class="hover:text-blue-600 transition">Tentang</a>
+                    <a href="#portfolio" class="hover:text-blue-600 transition">Karya</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Logika sederhana untuk mobile menu
+        const menuBtn = document.getElementById('menu-btn');
+        const nav = document.querySelector('header ul');
+
+        menuBtn.addEventListener('click', () => {
+            nav.classList.toggle('hidden');
+            nav.classList.toggle('flex');
+            nav.classList.toggle('flex-col');
+            nav.classList.toggle('absolute');
+            nav.classList.toggle('top-full');
+            nav.classList.toggle('left-0');
+            nav.classList.toggle('w-full');
+            nav.classList.toggle('bg-white');
+            nav.classList.toggle('p-6');
+            nav.classList.toggle('shadow-lg');
+            nav.classList.toggle('space-y-4');
+        });
+
+        // Efek smooth scroll (Sudah ditangani oleh CSS scroll-smooth, 
+        // namun script ini bisa digunakan untuk menutup menu mobile saat link diklik)
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (!nav.classList.contains('hidden')) {
+                    nav.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
